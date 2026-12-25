@@ -34,11 +34,11 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 
 ```txt
-Other         14 hrs 7 mins         █████████████████▒░░░░░░░   68.91 %
-Markdown      2 hrs 45 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.43 %
-Bash          1 hr 30 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   07.36 %
-TypeScript    40 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.29 %
-YAML          35 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.86 %
+Other         17 hrs 37 mins        ██████████████▒░░░░░░░░░░   57.90 %
+Markdown      5 hrs 7 mins          ████▒░░░░░░░░░░░░░░░░░░░░   16.86 %
+Bash          2 hrs 23 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 %
+YAML          1 hr 29 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   04.92 %
+TypeScript    1 hr 5 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 %
 ```
 
 <!--END_SECTION:waka-->
